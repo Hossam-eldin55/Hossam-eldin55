@@ -1,6 +1,15 @@
-# 💫 About Me:
-I'm a Computer Science Engineering student with a strong interest in Data Engineering.<br><br>I enjoy building practical projects that combine algorithms, problem-solving, and real-world applications.<br>
+<p align="center">
+  <a href="https://github.com/Hossam-eldin55">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=54&height=90&width=826&text=Hello!%20I'm%20Hossam%20Eldin" alt="Hello! I&#39;m Hossam Eldin" />
+  </a>
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=370&height=44&lines=CSE%20Student;Aspiring%20Data%20Engineer" alt="Typing headlines" />
+</p>
+
+
+### Focused on Data Engineering, ETL workflows, and data modeling. Working with Python, SQL, and modern data technologies to build reliable and scalable data solutions.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hossam-eldin-m-hmady) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Hossammahmod555@gmail.com) 
