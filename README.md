@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Computer Science Engineering student with a strong interest in Data Science and Machine Learning.<br><br>I enjoy building practical projects that combine algorithms, problem-solving, and real-world applications.<br>
+I'm a Computer Science Engineering student with a strong interest in Data Engineering.<br><br>I enjoy building practical projects that combine algorithms, problem-solving, and real-world applications.<br>
 
 
 ## 🌐 Socials:
